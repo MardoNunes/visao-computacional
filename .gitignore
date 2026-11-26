@@ -3,7 +3,10 @@ __pycache__/
 *.pyc
 data/*
 models/*
-results/*
+results/.matplotlib
+results/metricas.txt
+results/validacao_execucao.log
+results/rapido
 !data/.gitkeep
 !models/.gitkeep
 !results/.gitkeep

@@ -1,4 +1,4 @@
-"""Download, divisão por imagens e pré-processamento sem guardar imagens em RAM."""
+"""Download, divisão por imagens e pré-processamento"""
 
 from pathlib import Path
 
