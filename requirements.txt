@@ -3,3 +3,4 @@ tensorflow-datasets
 scikit-learn
 matplotlib
 numpy
+importlib-resources
